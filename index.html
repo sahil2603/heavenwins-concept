@@ -1,27 +1,22 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HeavenWins | Homepage concept by Sahil Builds</title><meta name="description" content="A homepage concept for HeavenWins, designed by Sahil Builds."><meta name="robots" content="noindex">
+<title>HeavenWins | Website concept by Sahil Builds</title><meta name="description" content="A website concept for HeavenWins, designed by Sahil Builds."><meta name="robots" content="noindex">
 <meta name="theme-color" content="#0d0206"><link rel="icon" href="img/logo.webp">
-<link rel="preload" href="grenze.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
-<a class="skip" href="#main">Skip to content</a>
-<canvas id="gl" aria-hidden="true"></canvas>
-<header><a class="lg" href="#top" aria-label="HeavenWins, back to top"><img src="img/logo.webp" alt="" width="50" height="50"></a>
-<nav aria-label="Main"><a href="#climb">Leaderboard</a><a href="#gates">Stream</a><a href="#coin">Flip</a><a href="#ways">Socials</a></nav>
-<div class="hr"><button id="snd" aria-pressed="false">Sound off</button><a class="bt" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch live</a></div></header>
+<script>try{if(sessionStorage.hw){delete sessionStorage.hw;document.documentElement.classList.add('arr');setTimeout(function(){document.documentElement.classList.remove('arr')},4000)}}catch(e){}</script>
+<link rel="preload" href="grenze.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body data-page="index">
+<a class="skip" href="#main">Skip to content</a><canvas id="gl" aria-hidden="true"></canvas>
+<header><a class="lg" href="./" aria-label="HeavenWins home"><img src="img/logo.webp" alt="" width="50" height="50"></a><nav aria-label="Main"><a href="./" aria-current=page>Home</a><a href="leaderboard.html">Leaderboard</a><a href="stream.html">Stream</a><a href="flip.html">Flip</a><a href="socials.html">Socials</a></nav>
+<div class="hr"><button id="snd" aria-pressed="false">Sound off</button><a class="bt" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch live</a><button id="mb" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<div id="menu" hidden><div class="ml"><a href="./" aria-current=page>Home</a><a href="leaderboard.html">Leaderboard</a><a href="stream.html">Stream</a><a href="flip.html">Flip</a><a href="socials.html">Socials</a></div><a class="bt big" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch on Kick</a></div>
 <main id="main">
-<section id="top"><h1 class="vh">Heaven<wbr>Wins</h1>
-<div class="ht" data-side><p class="lead">People call me Heaven. <br>Pick a side.</p><div class="row"><a class="bt big" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch on Kick</a><a class="bt big dk" href="#climb">See the race</a></div></div>
-<div class="hrc" data-side><span class="k" id="cdl">December race ends in</span><b class="cd" id="cd1">--</b><span class="k">$1,000 for the top seven</span></div></section>
-<section id="climb" aria-label="Leaderboard"><div class="pin">
+<section id="top" data-s="0"><h1 class="vh">Heaven<wbr>Wins</h1>
+<div class="ht" data-side><p class="lead">People call me Heaven. <br>Pick a side.</p><div class="row"><a class="bt big" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch on Kick</a><a class="bt big dk" href="leaderboard.html">See the race</a></div></div>
+<div class="hrc" data-side><span class="k cdl"></span><b class="cd">--</b><span class="k">$1,000 for the top seven</span></div></section>
+<section id="climb" data-s="climb" aria-label="Leaderboard climb"><div class="pin">
 <div class="intro" data-side><h2>Seven climb out.<br>One gets in.</h2><p>Scroll to climb the December race.</p></div>
 <div class="card" id="card" data-side aria-hidden="true"><div class="rk" id="rk">7</div><div class="in"><div class="nm" id="nm"></div><dl><div><dt>Wagered</dt><dd id="wg"></dd></div><div><dt>Takes home</dt><dd id="pz"></dd></div></dl><div class="gap" id="gp"></div></div></div>
 <ol class="lad" id="lad" data-side></ol></div></section>
-<section id="gates"><div class="gt"><h2>Raw streams.<br>Real balance.</h2><p>No fake balance, no script. Slots, high stakes and giveaways, live on Kick with 3,179 people following.</p><div class="row"><button class="bt big" id="open">Open the gates</button><a class="ln" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Go to Kick</a></div></div>
-<div class="gw"><div class="gate" id="gate"><div class="ins" id="ins"><svg id="mask" viewBox="0 0 300 330" aria-hidden="true"><g fill="none" stroke="#d6ff1f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M38 40Q150 14 262 40"/><path d="M30 62Q22 110 34 158M270 62q8 48-4 96"/><path class="ey" d="M62 88l54 78M116 84l-54 84M74 82l54 78M104 80l-54 84"/><path class="ey" d="M184 84l54 84M238 88l-54 78M196 80l54 84M226 82l-54 78"/><path d="M122 200q28 22 56 0"/><path d="M34 190Q80 268 150 268T266 190"/><path d="M52 188Q92 246 150 246T248 188"/><path d="M52 200l-10 20M76 218l-14 24M100 232l-10 28M126 240l-4 32M150 242v34M174 240l4 32M200 232l10 28M224 218l14 24M248 200l10 20"/></g></svg><p id="insx">Waiting for the next stream</p></div>
-<div class="dr l"><i></i></div><div class="dr r"><i></i></div></div></div></section>
-<section id="coin"><h2>Heaven or hell?</h2><div class="cs" aria-hidden="true"></div>
-<div class="cb"><p id="say" role="status">Call it, then flip.</p><div class="row"><button class="ch hv" data-c="0">Heaven</button><button class="ch he" data-c="1">Hell</button></div>
-<div class="sc"><span>Streak <b id="sk">0</b></span><span>Best <b id="bs">0</b></span><span>Heaven <b id="nh">0</b></span><span>Hell <b id="nl">0</b></span></div><p class="sm">Just for fun. Nothing to win, nothing to lose.</p></div></section>
-<section id="ways"><h2>Pick your poison</h2><div class="sl" id="sl"></div></section>
-<section id="end"><img class="me" src="img/heaven.webp" alt="HeavenWins in his white hoodie and neon mask" width="1400" height="1400" loading="lazy"><p class="fin">Heaven<br>wins.</p><div class="row"><a class="bt big" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch on Kick</a><a class="ln" href="https://discord.gg/heavenwins" target="_blank" rel="noopener">Join the Discord</a></div>
-<footer><p>18+ only. Gambling is for entertainment. Play responsibly.</p><p>Concept by <a href="https://sahilbuilds.com" target="_blank" rel="noopener">Sahil Builds</a>. Not the official site. Standings copied from heavenwins.online on 29 Dec 2026, names shortened.</p></footer></section>
-</main><script src="app.js" defer></script></body></html>
+<section id="ways" data-s="-1"><h2 class="vh">Where next</h2>
+<a class="wy" href="leaderboard.html"><b>The race</b><span><i class="cdl"></i> <i class="cd2"></i></span></a><a class="wy" href="stream.html"><b>The gates</b><span>Raw streams, real balance</span></a><a class="wy" href="flip.html"><b>Heaven or hell</b><span>Flip the coin</span></a><a class="wy" href="socials.html"><b>Pick your poison</b><span>Six ways to follow</span></a></section>
+<section id="end" data-s="1"><img class="me" src="img/heaven.webp" alt="HeavenWins in his white hoodie and neon mask" width="1400" height="1400" loading="lazy"><p class="fin">Heaven<br>wins.</p><div class="row"><a class="bt big" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch on Kick</a><a class="ln" href="https://discord.gg/heavenwins" target="_blank" rel="noopener">Join the Discord</a></div></section>
+<footer data-side><p>18+ only. Gambling is for entertainment. Play responsibly.</p><p>Concept by <a href="https://sahilbuilds.com" target="_blank" rel="noopener">Sahil Builds</a>. Not the official site. Standings copied from heavenwins.online on 29 Dec 2026, names shortened.</p></footer>
+</main><div id="wipe" aria-hidden="true"><i></i></div><script src="app.js" defer></script></body></html>

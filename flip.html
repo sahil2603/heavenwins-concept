@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heaven or hell, HeavenWins | Website concept by Sahil Builds</title><meta name="description" content="Flip the HeavenWins coin, concept."><meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0206"><link rel="icon" href="img/logo.webp">
+<script>try{if(sessionStorage.hw){delete sessionStorage.hw;document.documentElement.classList.add('arr');setTimeout(function(){document.documentElement.classList.remove('arr')},4000)}}catch(e){}</script>
+<link rel="preload" href="grenze.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body data-page="flip">
+<a class="skip" href="#main">Skip to content</a><canvas id="gl" aria-hidden="true"></canvas>
+<header><a class="lg" href="./" aria-label="HeavenWins home"><img src="img/logo.webp" alt="" width="50" height="50"></a><nav aria-label="Main"><a href="./">Home</a><a href="leaderboard.html">Leaderboard</a><a href="stream.html">Stream</a><a href="flip.html" aria-current=page>Flip</a><a href="socials.html">Socials</a></nav>
+<div class="hr"><button id="snd" aria-pressed="false">Sound off</button><a class="bt" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch live</a><button id="mb" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<div id="menu" hidden><div class="ml"><a href="./">Home</a><a href="leaderboard.html">Leaderboard</a><a href="stream.html">Stream</a><a href="flip.html" aria-current=page>Flip</a><a href="socials.html">Socials</a></div><a class="bt big" href="https://kick.com/heavenwins" target="_blank" rel="noopener">Watch on Kick</a></div>
+<main id="main">
+<section id="coin" data-s="coin"><h1>Heaven or hell?</h1><div class="cs" aria-hidden="true"></div>
+<div class="cb"><p id="say" role="status">Call it, then flip.</p><div class="row"><button class="ch hv" data-c="0">Heaven</button><button class="ch he" data-c="1">Hell</button></div>
+<div class="sc"><span>Streak <b id="sk">0</b></span><span>Best <b id="bs">0</b></span><span>Heaven <b id="nh">0</b></span><span>Hell <b id="nl">0</b></span></div><p class="sm">Just for fun. Nothing to win, nothing to lose.</p></div>
+<ol class="hi" id="hi" aria-label="Last flips"></ol></section>
+<footer data-side><p>18+ only. Gambling is for entertainment. Play responsibly.</p><p>Concept by <a href="https://sahilbuilds.com" target="_blank" rel="noopener">Sahil Builds</a>. Not the official site. Standings copied from heavenwins.online on 29 Dec 2026, names shortened.</p></footer>
+</main><div id="wipe" aria-hidden="true"><i></i></div><script src="app.js" defer></script></body></html>
